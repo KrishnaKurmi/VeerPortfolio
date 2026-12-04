@@ -131,7 +131,8 @@ export default function Hero() {
               e.preventDefault();
               scrollToTarget("#work");
             }}
-            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-zinc-950 dark:bg-zinc-100 text-white dark:text-zinc-950 font-semibold text-sm hover:bg-zinc-800 dark:hover:bg-zinc-200 transition-all shadow-sm active:scale-98 group cursor-pointer"
+            data-cursor-label="Explore"
+            className="cursor-target inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-zinc-950 dark:bg-zinc-100 text-white dark:text-zinc-950 font-semibold text-sm hover:bg-zinc-800 dark:hover:bg-zinc-200 transition-all shadow-sm active:scale-98 group cursor-pointer"
             variants={itemVariants}
             whileHover={{ y: -2, boxShadow: "0 20px 25px -5px rgba(0, 0, 0, 0.15)" }}
             whileTap={{ scale: 0.98 }}
@@ -149,7 +150,8 @@ export default function Hero() {
             href={portfolio.personal.resume}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 text-zinc-800 dark:text-zinc-200 font-semibold text-sm hover:border-zinc-400 dark:hover:border-zinc-600 hover:bg-zinc-50 dark:hover:bg-zinc-800 transition-all shadow-2xs active:scale-98 cursor-pointer"
+            data-cursor-label="Resume"
+            className="cursor-target inline-flex items-center gap-2 px-5 py-3.5 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 text-zinc-800 dark:text-zinc-200 font-semibold text-sm hover:border-zinc-400 dark:hover:border-zinc-600 hover:bg-zinc-50 dark:hover:bg-zinc-800 transition-all shadow-2xs active:scale-98 cursor-pointer"
             variants={itemVariants}
             whileHover={{ y: -2 }}
             whileTap={{ scale: 0.98 }}
@@ -167,7 +169,8 @@ export default function Hero() {
                 href={portfolio.personal.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-3 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-zinc-100 hover:border-zinc-400 dark:hover:border-zinc-600 hover:bg-zinc-50 dark:hover:bg-zinc-800 transition-all shadow-2xs inline-flex cursor-pointer"
+                data-cursor-label="GitHub"
+                className="cursor-target p-3 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-zinc-100 hover:border-zinc-400 dark:hover:border-zinc-600 hover:bg-zinc-50 dark:hover:bg-zinc-800 transition-all shadow-2xs inline-flex cursor-pointer"
                 aria-label="GitHub Profile"
               >
                 <motion.div whileHover={{ scale: 1.1, rotate: 5 }} whileTap={{ scale: 0.95 }}>
@@ -181,7 +184,8 @@ export default function Hero() {
                 href={portfolio.personal.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-3 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-zinc-100 hover:border-zinc-400 dark:hover:border-zinc-600 hover:bg-zinc-50 dark:hover:bg-zinc-800 transition-all shadow-2xs inline-flex cursor-pointer"
+                data-cursor-label="LinkedIn"
+                className="cursor-target p-3 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-zinc-100 hover:border-zinc-400 dark:hover:border-zinc-600 hover:bg-zinc-50 dark:hover:bg-zinc-800 transition-all shadow-2xs inline-flex cursor-pointer"
                 aria-label="LinkedIn Profile"
               >
                 <motion.div whileHover={{ scale: 1.1, rotate: -5 }} whileTap={{ scale: 0.95 }}>
@@ -223,7 +227,7 @@ export default function Hero() {
         ].map((card, idx) => (
           <motion.div
             key={idx}
-            className="hero-card p-5 rounded-2xl border border-zinc-200/80 dark:border-zinc-800 bg-white/90 dark:bg-zinc-900/90 backdrop-blur-md shadow-[0_1px_3px_0_rgba(0,0,0,0.02)] dark:shadow-[0_1px_3px_0_rgba(0,0,0,0.4)] hover:border-zinc-400 dark:hover:border-zinc-700 transition-all"
+            className="hero-card cursor-target p-5 rounded-2xl border border-zinc-200/80 dark:border-zinc-800 bg-white/90 dark:bg-zinc-900/90 backdrop-blur-md shadow-[0_1px_3px_0_rgba(0,0,0,0.02)] dark:shadow-[0_1px_3px_0_rgba(0,0,0,0.4)] hover:border-zinc-400 dark:hover:border-zinc-700 transition-all"
             variants={itemVariants}
             whileHover={{
               y: -4,

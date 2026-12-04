@@ -60,14 +60,16 @@ export default function Contact() {
           <div className="flex flex-col sm:flex-row sm:items-center gap-4 mb-8">
             <a
               href={`mailto:${portfolio.personal.email}`}
-              className="font-display font-extrabold text-2xl sm:text-4xl md:text-5xl text-zinc-950 dark:text-zinc-100 hover:text-zinc-700 dark:hover:text-zinc-300 transition-colors tracking-tight underline decoration-1 underline-offset-8"
+              data-cursor-label="Email"
+              className="cursor-target font-display font-extrabold text-2xl sm:text-4xl md:text-5xl text-zinc-950 dark:text-zinc-100 hover:text-zinc-700 dark:hover:text-zinc-300 transition-colors tracking-tight underline decoration-1 underline-offset-8"
             >
               {portfolio.personal.email}
             </a>
 
             <button
               onClick={copyEmail}
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-zinc-200/80 dark:border-zinc-700 bg-[#F9F9F6] dark:bg-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-500 hover:bg-white dark:hover:bg-zinc-700 text-xs font-mono font-semibold text-zinc-800 dark:text-zinc-200 transition-all cursor-pointer self-start sm:self-auto active:scale-95"
+              data-cursor-label={copied ? "Copied" : "Copy"}
+              className="cursor-target inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-zinc-200/80 dark:border-zinc-700 bg-[#F9F9F6] dark:bg-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-500 hover:bg-white dark:hover:bg-zinc-700 text-xs font-mono font-semibold text-zinc-800 dark:text-zinc-200 transition-all cursor-pointer self-start sm:self-auto active:scale-95"
               aria-label="Copy email address"
             >
               {copied ? (
@@ -87,7 +89,8 @@ export default function Contact() {
           <div className="flex flex-wrap items-center gap-4 pt-4 border-t border-zinc-200/80 dark:border-zinc-800">
             <a
               href={`mailto:${portfolio.personal.email}`}
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-zinc-950 dark:bg-zinc-100 text-white dark:text-zinc-950 text-sm font-semibold hover:bg-zinc-800 dark:hover:bg-zinc-200 hover:-translate-y-0.5 transition-all shadow-[0_10px_30px_rgba(0,0,0,0.12)] active:scale-95 cursor-pointer"
+              data-cursor-label="Email"
+              className="cursor-target inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-zinc-950 dark:bg-zinc-100 text-white dark:text-zinc-950 text-sm font-semibold hover:bg-zinc-800 dark:hover:bg-zinc-200 hover:-translate-y-0.5 transition-all shadow-[0_10px_30px_rgba(0,0,0,0.12)] active:scale-95 cursor-pointer"
             >
               <Mail className="w-4 h-4" />
               <span>Send Message</span>
@@ -98,7 +101,8 @@ export default function Contact() {
               href={portfolio.personal.resume}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl border border-zinc-200/80 dark:border-zinc-700 bg-white dark:bg-zinc-800 text-zinc-800 dark:text-zinc-200 text-sm font-semibold hover:border-zinc-400 dark:hover:border-zinc-500 hover:bg-zinc-50 dark:hover:bg-zinc-700 hover:-translate-y-0.5 transition-all active:scale-95 shadow-2xs cursor-pointer"
+              data-cursor-label="Resume"
+              className="cursor-target inline-flex items-center gap-2 px-5 py-3.5 rounded-xl border border-zinc-200/80 dark:border-zinc-700 bg-white dark:bg-zinc-800 text-zinc-800 dark:text-zinc-200 text-sm font-semibold hover:border-zinc-400 dark:hover:border-zinc-500 hover:bg-zinc-50 dark:hover:bg-zinc-700 hover:-translate-y-0.5 transition-all active:scale-95 shadow-2xs cursor-pointer"
             >
               <FileText className="w-4 h-4 text-zinc-500 dark:text-zinc-400" />
               <span>Download Resume</span>
@@ -152,7 +156,8 @@ export default function Contact() {
               href={portfolio.personal.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-between p-3 rounded-xl border border-zinc-200/80 dark:border-zinc-700 bg-[#F9F9F6] dark:bg-zinc-800 hover:bg-white dark:hover:bg-zinc-700 hover:border-zinc-400 dark:hover:border-zinc-500 transition-all group"
+              data-cursor-label="GitHub"
+              className="cursor-target flex items-center justify-between p-3 rounded-xl border border-zinc-200/80 dark:border-zinc-700 bg-[#F9F9F6] dark:bg-zinc-800 hover:bg-white dark:hover:bg-zinc-700 hover:border-zinc-400 dark:hover:border-zinc-500 transition-all group"
             >
               <div className="flex items-center gap-2.5 text-xs font-mono font-semibold text-zinc-800 dark:text-zinc-200">
                 <GithubIcon className="w-4 h-4 text-zinc-800 dark:text-zinc-200" />
@@ -165,7 +170,8 @@ export default function Contact() {
               href={portfolio.personal.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-between p-3 rounded-xl border border-zinc-200/80 dark:border-zinc-700 bg-[#F9F9F6] dark:bg-zinc-800 hover:bg-white dark:hover:bg-zinc-700 hover:border-zinc-400 dark:hover:border-zinc-500 transition-all group"
+              data-cursor-label="LinkedIn"
+              className="cursor-target flex items-center justify-between p-3 rounded-xl border border-zinc-200/80 dark:border-zinc-700 bg-[#F9F9F6] dark:bg-zinc-800 hover:bg-white dark:hover:bg-zinc-700 hover:border-zinc-400 dark:hover:border-zinc-500 transition-all group"
             >
               <div className="flex items-center gap-2.5 text-xs font-mono font-semibold text-zinc-800 dark:text-zinc-200">
                 <LinkedinIcon className="w-4 h-4 text-zinc-800 dark:text-zinc-200" />

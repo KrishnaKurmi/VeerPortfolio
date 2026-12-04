@@ -44,7 +44,8 @@ export default function Footer() {
             href={portfolio.personal.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-zinc-500 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-zinc-100 transition-colors p-1"
+            data-cursor-label="GitHub"
+            className="cursor-target text-zinc-500 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-zinc-100 transition-colors p-1"
             aria-label="GitHub"
           >
             <GithubIcon className="w-4 h-4" />
@@ -54,7 +55,8 @@ export default function Footer() {
             href={portfolio.personal.linkedin}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-zinc-500 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-zinc-100 transition-colors p-1"
+            data-cursor-label="LinkedIn"
+            className="cursor-target text-zinc-500 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-zinc-100 transition-colors p-1"
             aria-label="LinkedIn"
           >
             <LinkedinIcon className="w-4 h-4" />
@@ -62,7 +64,8 @@ export default function Footer() {
 
           <a
             href={`mailto:${portfolio.personal.email}`}
-            className="text-zinc-500 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-zinc-100 transition-colors p-1"
+            data-cursor-label="Email"
+            className="cursor-target text-zinc-500 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-zinc-100 transition-colors p-1"
             aria-label="Email"
           >
             <Mail className="w-4 h-4" />
@@ -70,7 +73,8 @@ export default function Footer() {
 
           <button
             onClick={scrollToTop}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-zinc-200/80 dark:border-zinc-800 bg-[#F9F9F6] dark:bg-zinc-900 text-xs font-mono text-zinc-800 dark:text-zinc-200 hover:border-zinc-400 dark:hover:border-zinc-600 transition-colors cursor-pointer"
+            data-cursor-label="Top"
+            className="cursor-target inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-zinc-200/80 dark:border-zinc-800 bg-[#F9F9F6] dark:bg-zinc-900 text-xs font-mono text-zinc-800 dark:text-zinc-200 hover:border-zinc-400 dark:hover:border-zinc-600 transition-colors cursor-pointer"
             aria-label="Back to top"
           >
             <span>Top</span>

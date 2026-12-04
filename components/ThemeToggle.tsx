@@ -35,8 +35,9 @@ export default function ThemeToggle() {
       onClick={handleToggle}
       disabled={isTransitioning}
       aria-label="Toggle theme"
+      data-cursor-label={theme === "light" ? "Dark" : "Light"}
       title={`Switch to ${theme === "light" ? "dark" : "light"} mode (Ink transition)`}
-      className="p-2.5 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors focus-visible:outline-hidden cursor-pointer disabled:opacity-60"
+      className="cursor-target p-2.5 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 text-zinc-700 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors focus-visible:outline-hidden cursor-pointer disabled:opacity-60"
     >
       {theme === "light" ? (
         <Moon className="w-4 h-4 text-zinc-800" />

@@ -143,7 +143,8 @@ export default function Projects() {
                       href={project.liveLink}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-zinc-950 dark:bg-zinc-100 text-white dark:text-zinc-950 text-xs font-semibold hover:bg-zinc-800 dark:hover:bg-zinc-200 hover:-translate-y-0.5 transition-all shadow-xs cursor-pointer"
+                      data-cursor-label="Visit"
+                      className="cursor-target inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-zinc-950 dark:bg-zinc-100 text-white dark:text-zinc-950 text-xs font-semibold hover:bg-zinc-800 dark:hover:bg-zinc-200 hover:-translate-y-0.5 transition-all shadow-xs cursor-pointer"
                     >
                       <span>Visit Live Store</span>
                       <ArrowUpRight className="w-3.5 h-3.5" />
@@ -155,7 +156,8 @@ export default function Projects() {
                       href={project.playStoreLink}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-zinc-950 dark:bg-zinc-100 text-white dark:text-zinc-950 text-xs font-semibold hover:bg-zinc-800 dark:hover:bg-zinc-200 hover:-translate-y-0.5 transition-all shadow-xs cursor-pointer"
+                      data-cursor-label="Play Store"
+                      className="cursor-target inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-zinc-950 dark:bg-zinc-100 text-white dark:text-zinc-950 text-xs font-semibold hover:bg-zinc-800 dark:hover:bg-zinc-200 hover:-translate-y-0.5 transition-all shadow-xs cursor-pointer"
                     >
                       <Play className="w-3.5 h-3.5 fill-[#D7F36A] text-[#D7F36A] dark:fill-emerald-600 dark:text-emerald-600" />
                       <span>Google Play Store</span>
@@ -168,7 +170,8 @@ export default function Projects() {
                       href={project.githubLink}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl border border-zinc-200/80 dark:border-zinc-700 bg-white dark:bg-zinc-800 text-zinc-800 dark:text-zinc-200 text-xs font-semibold hover:border-zinc-400 dark:hover:border-zinc-500 hover:bg-zinc-50 dark:hover:bg-zinc-700 hover:-translate-y-0.5 transition-all shadow-2xs cursor-pointer"
+                      data-cursor-label="Code"
+                      className="cursor-target inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl border border-zinc-200/80 dark:border-zinc-700 bg-white dark:bg-zinc-800 text-zinc-800 dark:text-zinc-200 text-xs font-semibold hover:border-zinc-400 dark:hover:border-zinc-500 hover:bg-zinc-50 dark:hover:bg-zinc-700 hover:-translate-y-0.5 transition-all shadow-2xs cursor-pointer"
                     >
                       <GithubIcon className="w-3.5 h-3.5 text-zinc-800 dark:text-zinc-200" />
                       <span>View Code</span>
@@ -206,7 +209,8 @@ export default function Projects() {
 
           <button
             onClick={() => setShowSecondary(!showSecondary)}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-zinc-200/80 dark:border-zinc-700 bg-[#F9F9F6] dark:bg-zinc-800 hover:bg-white dark:hover:bg-zinc-700 text-xs font-mono font-semibold text-zinc-800 dark:text-zinc-200 transition-all self-start sm:self-auto cursor-pointer"
+            data-cursor-label={showSecondary ? "Collapse" : "Expand"}
+            className="cursor-target inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-zinc-200/80 dark:border-zinc-700 bg-[#F9F9F6] dark:bg-zinc-800 hover:bg-white dark:hover:bg-zinc-700 text-xs font-mono font-semibold text-zinc-800 dark:text-zinc-200 transition-all self-start sm:self-auto cursor-pointer"
           >
             <span>{showSecondary ? "Hide Archive" : "Expand Archive"}</span>
             {showSecondary ? (
@@ -269,7 +273,8 @@ export default function Projects() {
                   href={proj.githubLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-zinc-800 dark:text-zinc-200 hover:text-zinc-950 dark:hover:text-white pt-3 border-t border-zinc-200/80 dark:border-zinc-800"
+                  data-cursor-label="Repo"
+                  className="cursor-target inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-zinc-800 dark:text-zinc-200 hover:text-zinc-950 dark:hover:text-white pt-3 border-t border-zinc-200/80 dark:border-zinc-800"
                 >
                   <GithubIcon className="w-3.5 h-3.5 text-zinc-800 dark:text-zinc-200" />
                   <span>GitHub Repository</span>

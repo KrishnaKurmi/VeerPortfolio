@@ -90,7 +90,8 @@ export default function Navigation() {
           {/* Brand Wordmark with signature lime marker block */}
           <Link
             href="/"
-            className="group flex items-center gap-3 text-current no-underline focus-visible:outline-hidden"
+            data-cursor-label="Home"
+            className="cursor-target group flex items-center gap-3 text-current no-underline focus-visible:outline-hidden"
           >
             <div className="w-8 h-8 rounded-lg bg-[#D7F36A] text-[#121212] flex items-center justify-center font-display font-extrabold text-sm tracking-wider transition-transform group-hover:scale-105 shadow-2xs border border-[#121212]/10">
               V
@@ -112,7 +113,7 @@ export default function Navigation() {
                 key={link.name}
                 href={link.href}
                 onClick={(e) => handleNavClick(e, link.href)}
-                className="px-3.5 py-1.5 text-sm font-medium text-zinc-600 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-zinc-100 transition-colors rounded-lg hover:bg-zinc-100/60 dark:hover:bg-white/10 cursor-pointer"
+                className="cursor-target px-3.5 py-1.5 text-sm font-medium text-zinc-600 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-zinc-100 transition-colors rounded-lg hover:bg-zinc-100/60 dark:hover:bg-white/10 cursor-pointer"
               >
                 {link.name}
               </a>
@@ -138,7 +139,8 @@ export default function Navigation() {
               href={portfolio.personal.resume}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-zinc-950 dark:bg-zinc-100 text-white dark:text-zinc-950 text-xs font-semibold hover:bg-zinc-800 dark:hover:bg-zinc-200 transition-all shadow-xs active:scale-98"
+              data-cursor-label="Open CV"
+              className="cursor-target inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-zinc-950 dark:bg-zinc-100 text-white dark:text-zinc-950 text-xs font-semibold hover:bg-zinc-800 dark:hover:bg-zinc-200 transition-all shadow-xs active:scale-98"
             >
               <FileText className="w-3.5 h-3.5" />
               <span>Resume</span>
