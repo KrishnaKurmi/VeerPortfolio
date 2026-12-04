@@ -46,10 +46,11 @@ export default function BackgroundInk() {
   }, [isTransitioning, setLayerDimensions]);
 
   return (
-    <div
-      aria-hidden="true"
-      className="fixed inset-0 pointer-events-none z-0 overflow-hidden select-none bg-[#C0D0BB] dark:bg-[#3F2F44] transition-colors duration-700"
-    >
+    <>
+      <div
+        aria-hidden="true"
+        className="fixed inset-0 pointer-events-none z-0 overflow-hidden select-none bg-[#C0D0BB] dark:bg-[#3F2F44] transition-colors duration-700"
+      >
       {/* 1. Tactical Fine Micro-Grain for Tactile Physical Depth */}
       <svg
         className="absolute inset-0 w-full h-full opacity-[0.035] dark:opacity-[0.045] mix-blend-overlay pointer-events-none"
@@ -115,8 +116,11 @@ export default function BackgroundInk() {
         />
       </div>
 
-      {/* 3. Authentic CodyHouse Animated Ink Transition Layer */}
+      </div>
+
+      {/* 3. Authentic CodyHouse Animated Ink Transition Layer (Renders Above Page Content) */}
       <div
+        aria-hidden="true"
         className={`cd-bg-transition-layer ${
           phase !== "idle" ? "visible" : ""
         } ${phase === "opening" ? "opening" : ""} ${
@@ -125,6 +129,6 @@ export default function BackgroundInk() {
       >
         <div ref={bgLayerRef} className="bg-layer" />
       </div>
-    </div>
+    </>
   );
 }
