@@ -36,7 +36,7 @@ export default function Contact() {
             06 // COLLABORATION &amp; ROLES
           </div>
           <h2 className="font-display font-extrabold text-3xl sm:text-4xl md:text-5xl text-zinc-950 dark:text-zinc-100 tracking-hero">
-            Let&apos;s Build Something Enduring.
+            Get in Touch.
           </h2>
         </div>
 

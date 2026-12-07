@@ -85,7 +85,7 @@ export default function Hero() {
           variants={itemVariants}
         >
           <Terminal className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
-          <span>Java Full-Stack Architect &middot; AI/ML Technologist</span>
+          <span>Java Full-Stack Developer &middot; B.Tech AI/ML &apos;27</span>
         </motion.div>
 
         {/* Editorial Headline with Serif Accent - Line by line animation */}
@@ -114,10 +114,10 @@ export default function Hero() {
           className="max-w-2xl text-base sm:text-lg md:text-xl text-zinc-600 dark:text-zinc-400 font-normal leading-relaxed mb-9"
           variants={itemVariants}
         >
-          Engineering reliable enterprise systems with{" "}
+          I build backend APIs and web applications with{" "}
           <strong className="text-zinc-950 dark:text-zinc-100 font-semibold">Java</strong>,{" "}
-          <strong className="text-zinc-950 dark:text-zinc-100 font-semibold">Spring Boot</strong>, and reactive{" "}
-          <strong className="text-zinc-950 dark:text-zinc-100 font-semibold">React</strong> interfaces — bridging scalable microservices with modern Generative AI.
+          <strong className="text-zinc-950 dark:text-zinc-100 font-semibold">Spring Boot</strong>, and{" "}
+          <strong className="text-zinc-950 dark:text-zinc-100 font-semibold">React</strong>, while exploring Generative AI and Spring AI during my B.Tech in AI/ML.
         </motion.p>
 
         {/* Action Row */}
@@ -209,7 +209,7 @@ export default function Hero() {
             num: "01",
             title: "Architecture",
             subtitle: "Backend Systems & Microservices",
-            desc: "Spring Boot 3, Spring Security, JWT, PostgreSQL, MySQL, and Docker fundamentals.",
+            desc: "Spring Boot, Spring Security, JWT, REST APIs, PostgreSQL, MySQL, and MongoDB.",
           },
           {
             num: "02",
@@ -220,8 +220,8 @@ export default function Hero() {
           {
             num: "03",
             title: "Active Research",
-            subtitle: "RAG & Autonomous Agents",
-            desc: "Semantic vector embeddings, Hugging Face Transformers, and tool-calling agent loops.",
+            subtitle: "Generative AI & RAG",
+            desc: "Prompt engineering, Hugging Face Transformers, vector embeddings, and Spring AI.",
             hasIcon: true,
           },
         ].map((card, idx) => (

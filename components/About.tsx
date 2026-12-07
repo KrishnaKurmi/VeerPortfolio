@@ -53,11 +53,11 @@ export default function About() {
       >
         <div>
           <div className="inline-block px-2.5 py-1 rounded bg-zinc-100 dark:bg-zinc-800 text-zinc-800 dark:text-zinc-200 font-mono text-[11px] font-bold tracking-wider uppercase mb-3">
-            02 // BACKGROUND &amp; PHILOSOPHY
+            02 // BACKGROUND
           </div>
           <h2 className="font-display font-extrabold text-3xl sm:text-4xl md:text-5xl text-zinc-950 dark:text-zinc-100 tracking-tight">
-            Engineering for <span className="font-serif italic font-normal text-zinc-700 dark:text-zinc-300">reliability</span>. <br />
-            Architecting for <span className="font-serif italic font-normal text-zinc-700 dark:text-zinc-300">scale</span>.
+            Four live team apps built with <br />
+            <span className="font-serif italic font-normal text-zinc-700 dark:text-zinc-300">Java &amp; Spring Boot</span>.
           </h2>
         </div>
 
@@ -124,7 +124,7 @@ export default function About() {
                   {portfolio.about.achievement}
                 </div>
                 <p className="text-xs sm:text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed pt-1">
-                  Demonstrated fast algorithmic problem solving, clean system design, and reliable software execution among collegiate engineering teams.
+                  First place among college teams in the annual coding contest at BTIRT.
                 </p>
               </div>
             </div>
@@ -178,7 +178,7 @@ export default function About() {
             </div>
 
             <p className="text-xs sm:text-sm text-zinc-600 dark:text-zinc-400 mb-5 leading-relaxed">
-              Bridging classical enterprise backends with modern AI primitives to architect intelligent, autonomous agent workflows:
+              Alongside my B.Tech in AI/ML, I experiment with Python, Spring AI, and Hugging Face Transformers to see how RAG and vector search fit into Spring Boot backends:
             </p>
 
             <div className="flex flex-wrap gap-2">
@@ -206,7 +206,7 @@ export default function About() {
             <div className="flex items-center gap-2 mb-4">
               <Cpu className="w-4 h-4 text-zinc-900 dark:text-emerald-400" />
               <h3 className="font-display font-bold text-sm uppercase tracking-wider text-zinc-950 dark:text-zinc-100">
-                Core Engineering Tenets
+                How I Build Backends
               </h3>
             </div>
 
@@ -214,21 +214,21 @@ export default function About() {
               <div className="flex items-start gap-3">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 mt-0.5 flex-shrink-0" />
                 <span className="text-zinc-600 dark:text-zinc-400 leading-relaxed">
-                  <strong className="text-zinc-950 dark:text-zinc-100 font-semibold">Clean Domain Layering:</strong> Strict separation of controllers, service orchestrators, and repository abstractions.
+                  I keep Spring Boot controllers, service classes, and database repositories separate so teammates can trace business rules and API validation without digging through one big file.
                 </span>
               </div>
 
               <div className="flex items-start gap-3">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 mt-0.5 flex-shrink-0" />
                 <span className="text-zinc-600 dark:text-zinc-400 leading-relaxed">
-                  <strong className="text-zinc-950 dark:text-zinc-100 font-semibold">Resilient Security:</strong> Role-based access control (RBAC), signed JWT sessions, and input sanitization.
+                  On Samvaad, Spring Security enforces separate permissions for students, faculty, and admins; on Jaldi Store, signed JWTs handle stateless auth between the React frontend and the API.
                 </span>
               </div>
 
               <div className="flex items-start gap-3">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 mt-0.5 flex-shrink-0" />
                 <span className="text-zinc-600 dark:text-zinc-400 leading-relaxed">
-                  <strong className="text-zinc-950 dark:text-zinc-100 font-semibold">Pragmatic Full-Stack:</strong> Pairing Spring Boot microservices with reactive, accessible frontend components.
+                  Depending on the project, I pair Spring Boot with server-rendered Thymeleaf views (Health Saathi, Samvaad) or a React and Vite frontend (Jaldi Store).
                 </span>
               </div>
             </div>

@@ -22,7 +22,7 @@ export default function Experience() {
         </div>
 
         <p className="text-xs sm:text-sm font-mono text-zinc-500 dark:text-zinc-400 max-w-xs sm:text-right">
-          ENTERPRISE SOFTWARE DELIVERY &middot; BACKEND APIS
+          SOFTWARE DEVELOPMENT INTERNSHIP &middot; BACKEND APIS
         </p>
       </div>
 
@@ -96,13 +96,13 @@ export default function Experience() {
                 <div className="flex items-start gap-2.5">
                   <CheckCircle className="w-4 h-4 text-emerald-600 dark:text-emerald-400 mt-0.5 flex-shrink-0" />
                   <span className="leading-relaxed">
-                    Architected modular REST APIs in Spring Boot powering product discovery, orders, and authentication.
+                    Built REST APIs in Spring Boot for product discovery, ordering workflows, and user authentication.
                   </span>
                 </div>
                 <div className="flex items-start gap-2.5">
                   <CheckCircle className="w-4 h-4 text-emerald-600 dark:text-emerald-400 mt-0.5 flex-shrink-0" />
                   <span className="leading-relaxed">
-                    Integrated Spring Security and JWT token lifecycles with role-based access for multi-tier user workflows.
+                    Implemented Spring Security with JWT sessions and role-based access across multi-user platforms.
                   </span>
                 </div>
                 <div className="flex items-start gap-2.5">
@@ -114,7 +114,7 @@ export default function Experience() {
                 <div className="flex items-start gap-2.5">
                   <CheckCircle className="w-4 h-4 text-emerald-600 dark:text-emerald-400 mt-0.5 flex-shrink-0" />
                   <span className="leading-relaxed">
-                    Managed schema design and query execution across relational (MySQL, PostgreSQL) and document (MongoDB) databases.
+                    Worked on database schemas and queries across MySQL, PostgreSQL, and MongoDB.
                   </span>
                 </div>
               </div>

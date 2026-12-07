@@ -35,7 +35,7 @@ export default function Projects() {
         </div>
 
         <p className="text-xs sm:text-sm font-mono text-zinc-500 dark:text-zinc-400 max-w-xs sm:text-right">
-          ENTERPRISE BACKENDS &middot; PRODUCTION APPS
+          SPRING BOOT &middot; PRODUCTION APPS
         </p>
       </div>
 

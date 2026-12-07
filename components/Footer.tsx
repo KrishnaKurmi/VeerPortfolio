@@ -33,7 +33,7 @@ export default function Footer() {
 
         {/* Tech Credits */}
         <div className="text-center md:text-left text-xs font-mono text-zinc-500 dark:text-zinc-400">
-          Engineered with <span className="text-zinc-950 dark:text-zinc-200 font-semibold">Next.js</span>,{" "}
+          Built with <span className="text-zinc-950 dark:text-zinc-200 font-semibold">Next.js</span>,{" "}
           <span className="text-zinc-950 dark:text-zinc-200 font-semibold">Tailwind CSS</span>, &amp;{" "}
           <span className="text-zinc-950 dark:text-zinc-200 font-semibold">Lenis</span>.
         </div>

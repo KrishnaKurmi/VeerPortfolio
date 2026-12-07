@@ -34,7 +34,7 @@ export default function ProjectsPage() {
           </h1>
 
           <p className="text-sm sm:text-base text-zinc-600 dark:text-zinc-400 max-w-2xl leading-[1.8]">
-            A comprehensive catalog of enterprise backend services, web applications, desktop systems, and distributed platforms engineered by Veer Singh Lodhi.
+            Web apps, Spring Boot backend services, and Java desktop projects built between 2024 and 2026.
           </p>
         </div>
 
